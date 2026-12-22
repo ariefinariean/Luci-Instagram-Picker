@@ -1,0 +1,13 @@
+.env*
+*.dpapi
+*.pem
+*.key
+*.log
+*.zip
+*.json
+*.csv
+*.xlsx
+*.txt
+node_modules/
+.DS_Store
+Thumbs.db

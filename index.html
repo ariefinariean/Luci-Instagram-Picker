@@ -1,0 +1,55 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>👻 Luci Instagram Picker</title><style>:root{color-scheme:light;--ink:#221c31;--muted:#716b80;--line:#e6e0ed;--accent:#6c38ad;--surface:#fff;--bg:#f6f3f9;font-family:Inter,Segoe UI,system-ui,sans-serif;font-size:13px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}header{display:flex;align-items:center;gap:14px;padding:18px 26px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}header .ghost{display:grid;place-items:center;font-size:32px;width:53px;height:53px;background:#f2e8fc;border-radius:16px;padding:4px}h1{font-size:23px;margin:0;letter-spacing:-.6px}h1 span{font-size:14px;margin-left:5px;font-weight:600;color:var(--accent)}header p{margin:2px 0;color:var(--muted)}.version{margin-left:auto;color:var(--muted)}main{display:grid;grid-template-columns:minmax(290px,340px) minmax(0,1fr);gap:18px;padding:20px;max-width:1200px;margin:auto}.settings,.activity{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}h2{font-size:18px;margin:0 0 14px}h3{font-size:14px;margin:20px 0 9px}label:not(.check){display:block;font-weight:600;margin:12px 0 5px}label small{font-weight:400;color:var(--muted)}input:not([type=checkbox]),select{width:100%;border:1px solid #dcd5e6;border-radius:8px;padding:9px 10px;background:#fff;color:var(--ink);font:inherit;min-width:0}input:focus,select:focus,button:focus-visible{outline:2px solid #a87ce0;outline-offset:2px}.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}.check{display:flex;align-items:center;gap:8px;margin:11px 0;color:#494156}.check input{accent-color:var(--accent);width:15px;height:15px}.folder{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:8px 0;color:var(--muted);font-size:11px}.folder span{flex-basis:100%}.sample,.note{font-size:12px;color:var(--muted);background:#f8f5fb;border-radius:8px;padding:12px;margin-top:14px;overflow-wrap:anywhere}.heading{display:flex;align-items:center;gap:8px}.heading h2,.heading h3{margin:0 auto 0 0}.tag{border-radius:20px;background:#eee7f6;color:var(--accent);font-weight:600;padding:5px 11px}.source{font-size:12px;color:var(--muted);overflow-wrap:anywhere;margin:12px 0 18px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.metrics div{background:#f6f2fa;border-radius:10px;padding:12px 8px;display:grid;gap:5px}.metrics strong{font-size:24px;color:var(--accent);line-height:1}.metrics span{font-size:11px;color:var(--muted)}progress{width:100%;height:8px;margin:16px 0;accent-color:var(--accent)}button{border:1px solid #d8cde4;border-radius:8px;background:#fff;color:#3d2c53;padding:9px 12px;font:inherit;font-weight:650;cursor:pointer}button:hover:not(:disabled){background:#f2eaf9}button.primary{background:var(--accent);border-color:var(--accent);color:white}button.primary:hover:not(:disabled){background:#542591}button.small{font-size:11px;padding:5px 7px}button:disabled{opacity:.42;cursor:not-allowed}.actions{display:flex;flex-wrap:wrap;gap:7px}.actions .primary{flex:1 1 50%}#status{margin-top:15px;min-height:44px;background:#f6f2fa;border-left:3px solid #9a6bc9;padding:12px;border-radius:7px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+[hidden]{display:none!important}body{line-height:1.4}small,.help{display:block;font-size:11.5px;color:var(--muted);margin-top:5px}
+textarea{resize:vertical;width:100%;min-height:84px;border-radius:8px;border:1px solid #dcd5e6;padding:9px;font:inherit;margin:7px 0}
+summary,a{color:var(--accent);font-weight:600;cursor:pointer}details{margin:10px 0}label input,label select{margin-top:5px;font-weight:400!important}
+hr{border:none;border-top:1px solid var(--line);margin:18px 0}#load{width:100%;margin:9px 0 2px}
+#note{color:#a33432}#source{max-height:90px;overflow:auto;white-space:pre-line}
+#result,#list{border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:350px}
+.entry{padding:11px 13px;margin:0;overflow-wrap:anywhere}.entry+.entry{border-top:1px solid var(--line)}
+.entry p{margin:6px 0;white-space:pre-wrap}.entry a{font-size:15px}
+.rank{background:#eee7f6;color:var(--accent);border-radius:7px;font-weight:700;padding:4px 8px;margin-right:10px}
+#empty,#list>p{margin:18px;color:var(--muted);font-size:12px}
+#search{margin-bottom:9px}#hint{margin:0}#hint:not(:empty){margin-top:10px;color:#913b15}
+.log{height:100px;overflow:auto;background:#292333;color:#dbcee8;border-radius:8px;padding:10px 13px;font:12px/1.7 ui-monospace,monospace;white-space:pre-wrap}
+.tag[data-ready=true]{background:#e5f5e8;color:#28723e}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:12px;gap:12px}.settings,.activity{padding:15px}header{padding:12px}.metrics{grid-template-columns:repeat(2,1fr)}}
+</style>
+<body><header><span class="ghost" aria-hidden="true">👻</span><div><h1>Luci <span>Instagram</span></h1><p>Picker</p></div><div class="version">Public edition</div></header>
+<main><section class="settings"><h2>Giveaway settings</h2>
+<label for=url>Instagram post or reel</label><input id=url placeholder="Paste an Instagram link" type=url>
+<button id=load class=primary>Load comments</button>
+<details id=connection open><summary id=summary>Connect Instagram</summary>
+<div id=credentials>
+<label for=mode>Token type</label>
+<select id=mode><option value=instagram>Instagram Login</option><option value=business>Meta Unified / Facebook Login</option></select>
+<div id=accountRow hidden><label for=account>Instagram professional account ID</label>
+<input id=account inputmode=numeric autocomplete=off placeholder="Numeric Instagram ID">
+<small>Use the Instagram ID shown in Meta, not your username or Facebook Page ID.</small></div>
+<label for=token>Access token</label>
+<input id=token type=password autocomplete=off spellcheck=false placeholder="Paste your own access token">
+<small>Use your own local installation. Luci keeps your token in this tab until you disconnect or refresh.</small>
+<p><button id=connect class=primary>Connect &amp; verify</button></p></div>
+<button id=forget hidden>Disconnect</button><small id=feedback role=status></small></details>
+<select aria-label="Recent Instagram posts" id=recent hidden></select>
+<details id=manual><summary>Import comments manually</summary><small>One comment per line. Separate username and comment with a space or tab. Each line counts once.</small><textarea id=raw placeholder="@maya Count me in @sam @lee"></textarea><button id=importer>Use comments</button></details>
+<p id=note role=alert></p><hr>
+<div id=rules><h2>Draw rules</h2><label>Number of winners<input type=number id=n value=1 min=1></label>
+<label>Minimum mentions per comment<input type=number id=m value=1 min=0></label>
+<small>Counts distinct @handles, excluding self-mentions.</small>
+<label>Minimum qualifying comments per user<input type=number id=k value=1 min=1></label>
+<label>Chances<select id=weight><option>One per person</option><option>One per qualifying comment</option></select></label>
+<label>Follow requirement<select id=follow><option>No check</option><option>Match follower list</option><option>Confirm winners manually</option></select></label>
+<div id=box hidden><small>Paste verified follower usernames separated by spaces or commas. Only listed users qualify.</small><textarea id=fans></textarea></div>
+<details><summary>Exclude accounts</summary><textarea id=exclude placeholder="@yourbrand @staff"></textarea><small>Post owner automatically excluded on API imports.</small></details>
+<div class=sample id=preview></div></div></section>
+<section class=activity><div class=heading><h2>Session</h2><span class=tag id=phase>Idle</span></div>
+<div id=source class=source></div><div id=stats class=metrics></div>
+<progress value=0 max=1 id=progress aria-label="Eligible share of participants"></progress>
+<div class=actions><button class=primary id=draw disabled>Draw winners</button><button id=demo>Try demo</button><button id=save disabled>Save results</button><button id=reset>Reset session</button></div>
+<div id=status role=status></div><p id=hint></p>
+<h3>Winners</h3><div id=result aria-live=polite></div>
+<h3>Participants</h3><input id=search type=search placeholder="Search by username" aria-label="Search by username"><div id=list></div>
+<h3>Activity log</h3><div class=log id=log></div>
+<div class=note>Save your results before changing the draw rules or loading another post. Each account can win only once.</div>
+</section></main><script src="picker.js"></script></body></html>
